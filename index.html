@@ -44,6 +44,7 @@
     ]
   }
   </script>
+<style>.mobile-garden{display:none}.index-panel{overflow:auto}.index-inner{height:auto;min-height:100%;padding:30px 0}.index-inner a{font-size:clamp(34px,min(7vw,7vh),105px);padding:1.5vh 0}@media(max-width:900px){.nav{grid-template-columns:auto 1fr auto}.mobile-garden{display:block;justify-self:center;font-size:11px}.index-inner a{font-size:clamp(24px,7vw,46px);gap:14px}}</style>
 </head>
 <body>
   <div class="loader"><span>DPLNC</span></div>
@@ -54,10 +55,12 @@
     <a href="#top" class="brand">DPLNC</a>
     <nav class="nav-links" aria-label="Primary">
       <a href="#work">Work</a>
+      <a href="/landscape/">Collection</a>
       <a href="#capabilities">Capabilities</a>
       <a href="#process">Process</a>
       <a href="#contact">Contact</a>
     </nav>
+    <a class="mobile-garden" href="/landscape/">Collection</a>
     <button class="index-btn" type="button" aria-expanded="false" aria-controls="indexPanel">Index</button>
   </header>
 
@@ -71,6 +74,7 @@
       <a href="#wall"><span>04</span> Feature Wall</a>
       <a href="#gate"><span>05</span> Arrival Gate</a>
       <a href="#bike"><span>06</span> Bicycle Shelter</a>
+      <a href="/landscape/"><span>07</span> Garden Studies</a>
     </div>
   </aside>
 
@@ -187,5 +191,6 @@
   <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js"></script>
   <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js"></script>
   <script src="script.js"></script>
+  <script>if(!window.gsap||!window.ScrollTrigger){document.querySelector(".loader").hidden=true;document.querySelector(".loader").style.display="none";const panel=document.querySelector(".index-panel");function menu(open){panel.classList.toggle("open",open);panel.setAttribute("aria-hidden",String(!open));document.querySelector(".index-btn").setAttribute("aria-expanded",String(open))}document.querySelector(".index-btn").onclick=()=>menu(true);panel.onclick=()=>menu(false)}</script>
 </body>
 </html>

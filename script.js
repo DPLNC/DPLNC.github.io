@@ -1,3 +1,4 @@
+if(window.gsap && window.ScrollTrigger){
 gsap.registerPlugin(ScrollTrigger);
 
 const cursor = document.querySelector(".cursor");
@@ -81,3 +82,4 @@ document.querySelectorAll(".magnetic").forEach(el => {
     if(img) gsap.to(img, {x:0, y:0, duration:.55, ease:"power2.out"});
   });
 });
+}
