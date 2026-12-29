@@ -17,8 +17,6 @@
   <meta name="twitter:card" content="summary_large_image" />
 
   <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' fill='%2315130f'/%3E%3Ctext x='50%25' y='54%25' dominant-baseline='middle' text-anchor='middle' font-family='Arial' font-size='18' fill='%23f5f1e9'%3ED%3C/text%3E%3C/svg%3E" />
-  <link rel="stylesheet" href="style.css" />
-
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
@@ -44,129 +42,124 @@
     ]
   }
   </script>
-<style>.mobile-garden{display:none}.index-panel{overflow:auto}.index-inner{height:auto;min-height:100%;padding:30px 0}.index-inner a{font-size:clamp(34px,min(7vw,7vh),105px);padding:1.5vh 0}@media(max-width:900px){.nav{grid-template-columns:auto 1fr auto}.mobile-garden{display:block;justify-self:center;font-size:11px}.index-inner a{font-size:clamp(24px,7vw,46px);gap:14px}}</style>
-</head>
-<body>
-  <div class="loader"><span>DPLNC</span></div>
-  <div class="grain" aria-hidden="true"></div>
-  <div class="cursor" aria-hidden="true"></div>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f5f1e9;color:#211e1a;font:14px Helvetica,Arial,sans-serif;--line:#403b342a;--pad:4vw}button{cursor:pointer;border:0;background:none;font:inherit;color:inherit;padding:10px 4px}button:hover{color:#866844}header,footer,.bar,.tools{display:flex;align-items:center;justify-content:space-between}header,footer{margin:0 var(--pad);height:10svh;border-bottom:1px solid var(--line)}header b{font-size:23px;letter-spacing:-1.4px}header span,small,#index{font-size:11px;letter-spacing:.17em;text-transform:uppercase}main{display:grid;grid-template-columns:25% 1fr;align-items:center;height:78svh;position:relative;padding:0 var(--pad)}aside{z-index:1;pointer-events:none}h1{font-size:clamp(44px,6.3vw,130px);font-weight:400;letter-spacing:-.078em;line-height:.93;margin:24px 0 15px}h2{font-size:17px;letter-spacing:-.04em;font-weight:500;margin:0}small,.stamp{color:#806e59}.spec{margin-top:46px;line-height:1.9;word-break:keep-all;color:#5c554d;font-size:13px;max-width:23em}#frame{position:absolute;inset:0 0 0 25%;cursor:grab;touch-action:none}#frame:active{cursor:grabbing}canvas,#poster{display:block;width:100%;height:100%;object-fit:contain}#poster{position:absolute;inset:0;mix-blend-mode:multiply;pointer-events:none}#poster[hidden]{display:none}.tools{position:absolute;bottom:2%;right:var(--pad);gap:16px;font-size:13px}.tools button[aria-pressed=true]{border-bottom:1px solid}.tools button{padding:7px 3px}.tools span{font-size:12px;color:#786e61;margin-right:18px}footer{border-top:1px solid var(--line);height:12svh;border-bottom:0}footer button{font-size:22px}#count{padding:0 25px;font-size:13px;font-variant-numeric:tabular-nums}#nextname{font-size:17px;letter-spacing:-.03em}dialog{background:#f5f1e9;color:inherit;border:0;padding:24px;width:min(480px,93vw);max-height:90svh}dialog::backdrop{background:#20160760}dialog button{display:flex;justify-content:space-between;align-items:center;width:100%;border-top:1px solid var(--line);font-size:20px;letter-spacing:-.04em}dialog button span{font-size:12px}dialog .bar button{width:auto;border:0}dialog button[aria-current=true]{color:#996234}
+@media(max-width:800px){body{--pad:5vw}header{height:8svh}header span{font-size:9px;letter-spacing:.09em}header b{font-size:18px}main{height:82svh;display:block}aside{padding-top:3svh}h1{font-size:min(12vw,7svh);margin:1.1svh 0}h2{font-size:14px}.spec{position:absolute;bottom:1.6svh;margin:0;max-width:90vw;font-size:12px}#frame{inset:17svh 0 16svh}.tools{left:var(--pad);bottom:10svh;gap:2px}.tools span{position:absolute;bottom:100%;width:100%;text-align:center;font-size:11px}footer{height:10svh}#nextname{font-size:14px}small{font-size:10px}}
+@media(max-height:530px){.spec,.tools span,header span{display:none}#frame{inset:0 0 9% 29%}.tools{bottom:0;left:auto;gap:10px}h1{font-size:36px}footer,header{height:12svh}main{height:76svh}}
+:root{--paper:#f5f1e9;--ink:#211e1a}body{background:var(--paper);color:var(--ink)}body.night{--paper:#413b35;--ink:#f5f1e9;--line:#ffffff40}.night :is(small,.spec,.tools span){color:#dfd2c4}.night button:hover{color:white}a{color:inherit;text-decoration:none}header>div,.cta{display:flex;gap:20px;align-items:center}#bag{font-size:13px}header span{position:absolute;left:50%;transform:translateX(-50%)}aside{pointer-events:auto}h1{font-size:clamp(40px,5.9vw,120px)}.spec{margin-top:30px}.cta{margin-top:16px;gap:14px;flex-wrap:wrap}.cta button{font-size:13px;letter-spacing:-.03em;border-bottom:1px solid var(--line);padding:8px 0;white-space:nowrap}.tools.static button{display:none}dialog{color:var(--ink);background:var(--paper);width:min(900px,95vw);max-height:90svh;overflow:hidden;padding:0}dialog .bar{padding:8px 24px;border-bottom:1px solid var(--line)}dialog .bar button{font-size:15px}#panel{overflow:auto;max-height:calc(90svh - 62px);padding:12px 26px 35px;overscroll-behavior:contain}.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:15px}dialog button{font:inherit;display:block;width:auto;border:0;letter-spacing:0}.item{text-align:left;border-bottom:1px solid var(--line);padding:0 0 14px}.item img{width:100%;display:block;aspect-ratio:16/9;object-fit:cover;margin-bottom:9px;background:#e9e3d8}.item b{font-size:19px;letter-spacing:-.04em;font-weight:400}dialog button span{display:block;color:inherit;margin-top:4px}nav{display:flex;gap:18px;margin-bottom:16px}nav [aria-pressed=true]{border-bottom:1px solid}article{max-width:610px;margin:16px auto;line-height:1.75;word-break:keep-all}h3{font-size:40px;line-height:1.2;margin:12px 0;letter-spacing:-.05em;font-weight:400}dt{font-size:12px;opacity:.8;padding-top:12px;border-top:1px solid var(--line)}dd{margin:0 0 16px}.actions,.entry{display:flex;gap:10px;align-items:center}.actions{flex-wrap:wrap;margin:18px 0}.actions button{border:1px solid var(--line);padding:8px 12px}.actions button:first-child{background:var(--ink);color:var(--paper)}.entry{border-bottom:1px solid var(--line)}.entry button:first-child{text-align:left;margin-right:auto;font-size:17px}.entry input,textarea{border:1px solid var(--line);background:transparent;color:inherit;padding:10px;font:inherit}.entry input{width:72px}textarea{width:100%;margin-top:8px;min-height:110px;display:block}label{display:block;margin-top:20px}article a{text-decoration:underline}dialog button[aria-current=true]{color:inherit;border-bottom:2px solid currentColor}
+@media(max-width:920px){.cta{gap:7px}.cta button{font-size:12px}.tools{gap:10px}}
+@media(max-width:800px){.cta{position:absolute;bottom:1.3svh;gap:18px}.spec{bottom:6.9svh}.tools{bottom:13.5svh}#frame{inset:17svh 0 20svh}h1{font-size:min(11vw,6.2svh)}header span{display:none}#bag,#index{font-size:12px}.grid{grid-template-columns:1fr 1fr;gap:10px}#panel{padding:8px 14px 24px}nav{gap:14px;font-size:13px}header>div{gap:12px}.tools{justify-content:space-between;gap:4px}.tools span{bottom:95%}}
+@media(max-height:650px) and (min-height:531px) and (max-width:800px){.tools{bottom:15.5svh}.tools span{display:none}.spec{bottom:7.8svh;line-height:1.45}.cta{bottom:0}#frame{bottom:22svh;top:19svh}}
+@media(max-height:530px){.tools{left:auto;bottom:0;gap:9px}#frame{inset:0 0 11% 30%}.cta{bottom:3svh;display:block}.cta button{display:block}h1{font-size:min(6vw,35px)}.tools span{display:none}.tools.static span{display:block;position:static}.spec{display:none}}
+.item img{aspect-ratio:1440/832;mix-blend-mode:multiply}.night .item img{mix-blend-mode:normal}#poster{mix-blend-mode:normal}.night #poster{border-radius:4px}
+@media(max-width:800px) and (min-height:531px){.tools span{pointer-events:none}}
 
-  <header class="nav">
-    <a href="#top" class="brand">DPLNC</a>
-    <nav class="nav-links" aria-label="Primary">
-      <a href="#work">Work</a>
-      <a href="/landscape/">Collection</a>
-      <a href="#capabilities">Capabilities</a>
-      <a href="#process">Process</a>
-      <a href="#contact">Contact</a>
-    </nav>
-    <a class="mobile-garden" href="/landscape/">Collection</a>
-    <button class="index-btn" type="button" aria-expanded="false" aria-controls="indexPanel">Index</button>
-  </header>
+.tools{justify-content:center;gap:2px;align-items:center}
+.tools button{font:18px Arial,sans-serif;width:40px;height:40px;padding:0}
+.tools span{position:static;display:block;width:auto;margin:0 10px 0 0;pointer-events:none}
+@media(max-width:800px) and (min-height:531px){.tools{left:0;right:0;bottom:14svh}.tools span{font-size:11px;margin:0 6px 0 0}}
+@media(max-height:650px) and (min-height:531px) and (max-width:800px){.tools{bottom:15svh}}
+@media(max-height:530px),(max-width:365px){.tools span{font-size:10px;margin:0}.tools button{width:33px;height:34px;font-size:16px}}
+nav{flex-wrap:wrap;gap:8px 15px}@media(max-width:450px){nav button{font-size:11px}nav{gap:6px 10px}}.related{margin-top:30px;border-top:1px solid #ccc5b8;padding-top:25px}.related .grid{margin:15px 0;grid-template-columns:repeat(2,1fr)}#panel nav{flex-wrap:wrap}html{scroll-behavior:smooth;scroll-padding-top:15px}
+body{word-break:keep-all;-webkit-font-smoothing:antialiased}
+body:has(dialog[open]){overflow:hidden}
+:focus-visible{outline:2px solid #af8748;outline-offset:3px}
+header{position:relative;z-index:3}header b{font-size:clamp(21px,2vw,36px);letter-spacing:-.075em}
+header nav{margin:0;position:absolute;left:50%;transform:translateX(-50%);gap:2.6vw;font-size:13px}
+header a:hover,section a:hover{opacity:.67}
+#bag,#index{font-size:13px;letter-spacing:-.02em}
+#code,.label,.cover p,.sectionhead span{font:11px/1.5 Arial,sans-serif;letter-spacing:.15em;text-transform:uppercase}
+#frame{touch-action:pan-y!important}
+footer{position:relative}
+footer a{position:absolute;left:50%;transform:translateX(-50%);font-size:12px;display:flex;align-items:center;gap:12px}
+footer a i{font-style:normal;font-size:18px;transition:transform .35s}
+footer a:hover i{transform:translateY(4px)}
+.tools{background:color-mix(in srgb,var(--paper) 80%,transparent)}
+.cover{height:88svh;position:relative;overflow:hidden;background:#292822;color:white}
+.cover img,.cover:after{width:100%;height:100%;object-fit:cover;position:absolute;inset:0}
+.cover:after{content:'';background:linear-gradient(transparent 30%,#0f100f85)}
+.cover div{position:absolute;bottom:7%;left:var(--pad);z-index:1}
+.cover strong{display:block;font-size:clamp(95px,17vw,370px);line-height:.89;letter-spacing:-.09em;margin-left:-.055em}
+.cover p{margin-bottom:2vw}
+.story,#process{display:grid;grid-template-columns:30% 1fr;padding:clamp(72px,10vw,205px) var(--pad)}
+.story h2{font-size:clamp(30px,4vw,74px);letter-spacing:-.07em}
+.story p,.steps p,.reach p{line-height:1.9;letter-spacing:-.027em}
+.story p{max-width:35em;color:#59534a;font-size:clamp(16px,1.42vw,26px);margin:1.6em 0 0}
+.label{padding-top:.7em;color:#786e61}
+#work{padding:0 var(--pad)}
+.sectionhead{display:flex;justify-content:space-between;align-items:baseline;border-top:1px solid var(--line);padding:2.2vw 0 3.4vw}
+.sectionhead h2{font-size:clamp(44px,6vw,120px);letter-spacing:-.078em;line-height:1.1;font-weight:400}
+.works{display:grid;grid-template-columns:repeat(12,1fr);gap:5vw 2vw}
+.works button{grid-column:span 7;text-align:left;padding:0;align-self:start}
+.works button:nth-child(4n+2),.works button:nth-child(4n+3){grid-column:span 5}
+.works button:nth-child(even){margin-top:6vw}
+.works button div{overflow:hidden;background:#ded9cd}
+.works img{display:block;width:100%;aspect-ratio:1.53;object-fit:cover;transition:transform .8s}
+.works button:nth-child(4n+2) img,.works button:nth-child(4n+3) img{aspect-ratio:1.28}
+.works button:hover img{transform:scale(1.035)}
+.works button span{display:flex;align-items:center;gap:15px;margin-top:14px;font-size:clamp(15px,1.25vw,24px);letter-spacing:-.04em}
+.works button span:after{content:'↗';margin-left:auto}
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:3vw}
+.steps>div{border-top:1px solid var(--line);padding-top:20px}
+.steps h3{font-size:clamp(20px,1.65vw,34px);margin-top:34px}
+.steps p{color:#59534a;margin:0}
+#contact{color:#f5f1e9;background:#23251f;padding:6vw var(--pad) 2vw;--line:#ffffff35}
+#contact .sectionhead{border:0;padding-top:0}
+.reach,.footer-inner,.footer-bottom{display:flex;justify-content:space-between;gap:24px;flex-wrap:wrap}
+.reach{margin:2vw 0 7vw}
+.reach a{display:block;font-size:clamp(26px,3vw,65px);letter-spacing:-.05em}
+.reach p{margin:0;color:#deded5}
+#ask{border-bottom:1px solid;padding:10px 0;margin-top:12px}
+.footer-inner,.footer-bottom{border-top:1px solid var(--line);padding:26px 0;color:#d7d7cf;font-size:12px}
+.footer-brand{font-size:27px;font-weight:bold;letter-spacing:-.07em}
+.footer-info,.footer-links{display:flex;flex-wrap:wrap;gap:10px 22px}
+.footer-info{max-width:670px;line-height:1.6}.footer-info p{margin:0}.footer-info strong{font-weight:400;color:#a5a59b;margin-right:5px}
+#viewer{width:100%;max-width:100%;max-height:100%;height:100dvh;background:#141511;color:white}
+#viewer[open]{display:grid;grid-template-rows:58px minmax(0,1fr) 68px}
+#viewer img{width:100%;height:100%;object-fit:contain}
+#viewer>div{display:flex;justify-content:center;gap:6vw;align-items:center}
+#viewer button{padding:12px 24px}#viewer div button{font-size:24px}#exitPhoto{justify-self:end}
+@media(max-width:840px){header nav{display:none}.story,#process{display:block}.label{margin-bottom:32px}.cover{height:66svh}.cover img{object-position:64% center}.sectionhead{padding:22px 0 30px}.sectionhead span{font-size:10px}.reach{margin:12px 0 58px}#contact{padding-top:52px}footer a{gap:5px;font-size:11px}#nextname{font-size:13px}#count{padding:0 10px}.steps{gap:4vw}}
+@media(max-width:620px){.works,.steps{display:block}.works button:nth-child(n){width:100%;margin:0 0 34px}.works button:nth-child(n) img{aspect-ratio:1.45}.works button span{margin-top:10px}.steps>div{position:relative;padding:20px 0 24px 42px}.steps small{position:absolute;left:0;top:24px}.steps h3{margin:0 0 10px}#process{padding-top:26px}footer a{left:56%}footer button{font-size:17px}.cover p{font-size:9px}.footer-links{gap:12px;font-size:11px}.tools span{font-size:10px}}
+@media(max-width:360px){footer a{position:static;transform:none}footer a i{display:none}#count{padding:0 4px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
+@media(max-width:800px) and (max-height:650px) and (min-height:531px){.tools{bottom:16.5svh}#frame{bottom:23svh}.spec{font-size:11px}.cta{bottom:.6svh}}
+@media(max-height:530px) and (max-width:750px){.tools span{display:none}.tools.static span{display:block}.tools{bottom:0}#frame{bottom:15%}}
+#frame:has(#poster:not([hidden])){cursor:default}
+#big{min-height:0}
+@media(max-width:800px){.spec{margin-top:0}}
+.angles{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin:24px 0}.angles figure{margin:0;min-width:0}.angles img{display:block;width:100%;aspect-ratio:800/505;background:#f0ece3}.angles figcaption{font-size:12px;margin-top:6px;color:#65594d}@media(max-width:570px){.angles{grid-template-columns:1fr;gap:20px}}.angles figure:nth-child(3){grid-column:1/-1}
 
-  <aside class="index-panel" id="indexPanel" aria-hidden="true">
-    <button class="close-index" type="button">Close</button>
-    <div class="index-inner">
-      <p class="eyebrow">Project Index</p>
-      <a href="#teahouse"><span>01</span> Tea House</a>
-      <a href="#pergola"><span>02</span> Pergola</a>
-      <a href="#dome"><span>03</span> Garden Dome</a>
-      <a href="#wall"><span>04</span> Feature Wall</a>
-      <a href="#gate"><span>05</span> Arrival Gate</a>
-      <a href="#bike"><span>06</span> Bicycle Shelter</a>
-      <a href="/landscape/"><span>07</span> Garden Studies</a>
-    </div>
-  </aside>
+#roomnav{position:absolute;right:var(--pad);top:2%;display:flex;gap:17px;z-index:2}
+#roomnav[hidden],#roomnav button:disabled{display:none}
+#roomnav button{font-size:13px;letter-spacing:-.03em;border-bottom:1px solid transparent;padding:9px 0}
+#roomnav [aria-pressed=true]{border-color:currentColor}
+#viewer #cap{text-align:center;word-break:keep-all}
+@media(max-width:800px){#roomnav{top:9svh;gap:12px}#roomnav button{font-size:12px}#viewer>div{gap:5px}}
+@media(max-height:530px){#roomnav{top:0;gap:12px}#roomnav button{font-size:11px;padding:4px 0}}
+@media(max-width:360px){#roomnav{top:11svh}#roomnav button{font-size:11px}}
+</style></head><body>
+<header id=top><a href="#top" aria-label="디피엘앤씨 홈"><b>DPLNC</b></a><nav aria-label="주요 메뉴"><a href="#work">Projects</a><a href="#about">Studio</a><a href="#contact">Contact</a></nav><div><button id=index>전체 제품 ＋</button><button id=bag>문의 목록</button></div></header>
+<main><aside><small id=code></small><h1></h1><h2></h2><div class=spec></div><div class=cta><button id=detail>제품 정보</button><button id=pick></button></div></aside><div id=frame><img id=poster alt=""></div><div id=roomnav hidden><button id=outside>외관</button><button id=inside>실내 3D</button><button id=pictures>실내 렌더 ↗</button></div><div class=tools><span id=tip>3D 불러오는 중</span><button id=minus aria-label="축소">－</button><button id=plus aria-label="확대">＋</button></div></main>
+<footer><div><button id=prev aria-label="이전 제품">⟵</button><span id=count></span><button id=next aria-label="다음 제품">⟶</button></div><a href="#studio">공간 보기 <i>↓</i></a><button id=nextname></button></footer>
+<dialog aria-labelledby=heading><div class=bar><b id=heading></b><button id=close>닫기 ×</button></div><section id=panel></section></dialog>
+<section class=cover id=studio>
+<img src="assets/hero.jpg" alt="해가 진 정원의 조명과 유리 돔">
+<div><p>Landscape Structures　 /　 Korea</p><strong>DPLNC</strong></div>
+</section>
+<section class=story id=about>
+<div class=label id=capabilities>Studio</div>
+<div><h2>정원에서 도시까지</h2><p>디피엘앤씨는 주거 단지와 공원, 상업 공간에 놓이는 조경시설물을 설계하고 제작합니다. 벤치에 앉았을 때의 시선부터 지붕 아래로 드는 빛, 거리를 걸으며 마주하는 입면까지 살핍니다.</p></div>
+</section>
+<section id=work><div class=sectionhead><h2>Projects</h2><span>공간 디자인　 /　 06</span></div><div class=works><button id="teahouse" aria-label="티하우스 사진 확대"><div><img loading="lazy" src="assets/teahouse.jpg" alt="티하우스"></div><span><small>01</small>티하우스</span></button><button id="pergola" aria-label="파고라 사진 확대"><div><img loading="lazy" src="assets/pergola.jpg" alt="파고라"></div><span><small>02</small>파고라</span></button><button id="dome" aria-label="가든 돔 사진 확대"><div><img loading="lazy" src="assets/dome.jpg" alt="가든 돔"></div><span><small>03</small>가든 돔</span></button><button id="wall" aria-label="경관 벽체 사진 확대"><div><img loading="lazy" src="assets/wall.jpg" alt="경관 벽체"></div><span><small>04</small>경관 벽체</span></button><button id="gate" aria-label="진입 게이트 사진 확대"><div><img loading="lazy" src="assets/gate.jpg" alt="진입 게이트"></div><span><small>05</small>진입 게이트</span></button><button id="bike" aria-label="자전거보관소 사진 확대"><div><img loading="lazy" src="assets/bike.jpg" alt="자전거보관소"></div><span><small>06</small>자전거보관소</span></button></div></section>
+<section id=process><div class=label>Process</div><div class=steps>
+<div><small>01</small><h3>공간 계획</h3><p>현장 사진과 배치도를 바탕으로 동선과 시야, 필요한 그늘의 범위를 정합니다.</p></div>
+<div><small>02</small><h3>상세 설계</h3><p>구조와 배수 경로를 검토하고, 재료가 만나는 모서리와 조명 위치를 도면에 담습니다.</p></div>
+<div><small>03</small><h3>제작과 설치</h3><p>금속 가공과 표면 마감, 현장 반입 조건에 맞춰 부재의 크기와 조립 순서를 조율합니다.</p></div></div></section>
+<section id=contact><div class=sectionhead><h2>Contact</h2><a href="#top">맨 위로 ↑</a></div>
+<div class=reach><div><a href="mailto:dp3613@naver.com">dp3613@naver.com</a><a href="tel:+82319083613">031 908 3613</a></div>
+<div><p>설치할 장소와 규모, 희망 일정을 알려주세요.<br>선택한 제품을 모아 문의서를 작성할 수 있습니다.</p><button id=ask>문의 목록 열기　↗</button></div></div>
 
-  <main id="top">
-    <section class="hero" aria-label="DPLNC intro">
-      <div class="hero-media magnetic">
-        <img src="assets/hero.jpg" alt="Architectural landscape structure at dusk" loading="eager">
-      </div>
-      <div class="hero-mark">
-        <p>Landscape Structures / Public Space</p>
-        <h1>DPLNC</h1>
-      </div>
-      <div class="hero-note">
-        <span>Design</span><i></i><span>Engineering</span><i></i><span>Fabrication</span>
-      </div>
-    </section>
-
-    <section class="intro" id="about">
-      <p class="eyebrow">About</p>
-      <h2>DPLNC</h2>
-      <div class="intro-grid">
-        <p>디피엘앤씨는 주거단지, 공원, 상업 공간에 어울리는 조경시설물과 공공공간 구조물을 설계·제작합니다.</p>
-        <p>파고라, 캐노피, 파빌리온, 게이트, 건축 벽체, 자전거보관소, 스트리트 퍼니처를 단순한 시설물이 아니라 공간의 인상을 만드는 요소로 다룹니다.</p>
-      </div>
-    </section>
-
-    <section class="work" id="work">
-      <article class="project" id="teahouse">
-        <figure class="project-media magnetic"><img src="assets/teahouse.jpg" alt="Modern tea house pavilion" loading="lazy"></figure>
-        <div class="project-caption"><span>Tea House</span><p>A quiet interior for pause, view and conversation.</p></div>
-      </article>
-
-      <article class="project" id="pergola">
-        <figure class="project-media magnetic"><img src="assets/pergola.jpg" alt="Graphite pergola with integrated lighting" loading="lazy"></figure>
-        <div class="project-caption"><span>Pergola</span><p>Open shelter with a measured structural rhythm.</p></div>
-      </article>
-
-      <article class="project" id="dome">
-        <figure class="project-media magnetic"><img src="assets/dome.jpg" alt="Garden dome at night with landscape lighting" loading="lazy"></figure>
-        <div class="project-caption"><span>Dome Pavilion</span><p>A small glowing room held inside the landscape.</p></div>
-      </article>
-
-      <article class="project" id="wall">
-        <figure class="project-media magnetic"><img src="assets/wall.jpg" alt="Illuminated feature wall with vertical fins" loading="lazy"></figure>
-        <div class="project-caption"><span>Feature Wall</span><p>A line, a surface, and a softened edge.</p></div>
-      </article>
-
-      <article class="project" id="gate">
-        <figure class="project-media magnetic"><img src="assets/gate.jpg" alt="Long architectural arrival gate" loading="lazy"></figure>
-        <div class="project-caption"><span>Gate Structure</span><p>The first gesture of a place, before the building begins.</p></div>
-      </article>
-
-      <article class="project" id="bike">
-        <figure class="project-media magnetic"><img src="assets/bike.jpg" alt="Bicycle parking shelter with illuminated roof" loading="lazy"></figure>
-        <div class="project-caption"><span>Bicycle Shelter</span><p>Everyday infrastructure refined into a lighter urban object.</p></div>
-      </article>
-    </section>
-
-    <section class="capability" id="capabilities">
-      <p class="eyebrow">Capabilities</p>
-      <div class="cap-list">
-        <div class="cap-item"><span>Pavilions</span><small>Places to gather</small></div>
-        <div class="cap-item"><span>Pergolas</span><small>Structures for shade</small></div>
-        <div class="cap-item"><span>Architectural Walls</span><small>Defining boundaries</small></div>
-        <div class="cap-item"><span>Urban Structures</span><small>Everyday infrastructure</small></div>
-        <div class="cap-item"><span>Site Furniture</span><small>Objects for public space</small></div>
-      </div>
-    </section>
-
-    <section class="process" id="process">
-      <p class="eyebrow">Process</p>
-      <div class="process-grid">
-        <div><span>01</span><h3>Concept</h3><p>Site mood, circulation, material tone and visual direction.</p></div>
-        <div><span>02</span><h3>Detail</h3><p>Structure, lighting, finish, module and installation logic.</p></div>
-        <div><span>03</span><h3>Fabrication</h3><p>Metalwork, panel coordination, surface finishing and site response.</p></div>
-      </div>
-    </section>
-
-    <section class="contact" id="contact">
-      <div>
-        <p class="eyebrow">Contact</p>
-        <h2>Designed and fabricated in Korea.</h2>
-      </div>
-      <div class="contact-grid">
-        <div><span>Office</span><p>Goyang, Korea</p></div>
-        <div><span>Email</span><a href="mailto:dp3613@naver.com">dp3613@naver.com</a></div>
-        <div><span>TEL</span><p>031 908 3613</p></div>
-      </div>
-    </section>
-  </main>
-
-  <footer class="site-footer">
     <div class="footer-inner">
       <div class="footer-brand">DPLNC</div>
       <div class="footer-info">
@@ -174,7 +167,7 @@
         <p><strong>대표자</strong> 이근호</p>
         <p><strong>사업자등록번호</strong> 128-86-30179</p>
         <p><strong>주소</strong> 경기도 파주시 탄현면 축현산단로 80</p>
-        <p><strong>전화</strong> 031 908 3613</p>
+        <p><strong>전화</strong> <a href="tel:+82319083613">031 908 3613</a></p>
         <p><strong>이메일</strong> <a href="mailto:dp3613@naver.com">dp3613@naver.com</a></p>
       </div>
     </div>
@@ -186,11 +179,6 @@
         <a href="https://www.ftc.go.kr/bizCommPop.do?wrkr_no=1288630179" rel="noopener" target="_blank">사업자정보확인</a>
       </div>
     </div>
-  </footer>
-
-  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js"></script>
-  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js"></script>
-  <script src="script.js"></script>
-  <script>if(!window.gsap||!window.ScrollTrigger){document.querySelector(".loader").hidden=true;document.querySelector(".loader").style.display="none";const panel=document.querySelector(".index-panel");function menu(open){panel.classList.toggle("open",open);panel.setAttribute("aria-hidden",String(!open));document.querySelector(".index-btn").setAttribute("aria-expanded",String(open))}document.querySelector(".index-btn").onclick=()=>menu(true);panel.onclick=()=>menu(false)}</script>
-</body>
-</html>
+  </section>
+<dialog id=viewer aria-labelledby=cap><button id=exitPhoto aria-label="사진 닫기">닫기　×</button><img id=big alt=""><div><button id=before aria-label="이전 사진">←</button><span id=cap></span><button id=after aria-label="다음 사진">→</button></div></dialog>
+<script>const album=["r651-room.webp", "r651-close.webp", "r651-sofa.webp", "r651-plan.webp"],roofViews={"L01": ["r651-L01-roof.webp", "r651-L01-under.webp"], "L02": ["r651-L02-roof.webp", "r651-L02-under.webp"], "L05": ["r651-L05-roof.webp", "r651-L05-under.webp", "r651-L05-detail.webp"]},standalone=false, notesFor={"L01": "지붕 구배 2.8%. 돌출이음은 후면 홈통 방향으로 이어집니다. 후면 기둥 뒤쪽 선홈통과 지중 배수구의 위치를 맞춥니다.", "L02": "출입구 폭 1,150 mm. 상부 패널 아래의 배수층과 유리 고정 방식, 출입구 단차를 현장에 맞춰 검토합니다.", "L03": "좌면 높이 445 mm. 좌판 사이 8 mm 틈과 하부 체결부의 작업 공간을 검토합니다.", "L04": "좌면 높이 445 mm, 팔걸이 상단 572 mm. 팔걸이 높이와 등판 각도는 착석 목업으로 확인합니다.", "L05": "거치대 중심 간격 723 mm. 핸들 간섭과 편측 지지 구조의 기초, 금속 지붕 고정 방식을 확인합니다.", "L06": "상판 지름 1,440 mm, 높이 746 mm. 스툴 포함 배치 치수이며 주변 통행 공간은 별도입니다.", "L07": "광원은 형태 검토용입니다. 기초와 배선 경로, 방수, 배광을 별도 협의합니다.", "M01": "좌면 높이 445 mm. 양 끝 돌출은 마감면 기준 각각 55 mm, 65 mm입니다.", "M02": "두 모듈 사이 12 mm. 하부 배수 슬롯, 거름층과 방수 내통을 식재 조건에 맞게 조정합니다.", "C01": "좌면 높이 445 mm. 식재 하중과 배수, 원호 레일 이음부를 확인합니다. 식물은 연출용입니다.", "C02": "주요 접근 방향을 기준으로 설치 각도를 정합니다. 내부 골조, 앵커와 전도 검토는 별도입니다.", "F01": "분리형 쿠션의 원단과 충전재, 반입 경로를 확인합니다.", "F02": "등받이 뒤 여유 공간과 쿠션 보관 방법을 확인합니다.", "T02": "상판 체결부와 받침 수평을 확인합니다.", "T03": "바닥 수평과 받침의 전도 안정성을 확인합니다.", "T04": "양쪽 벤치와 출입 동선을 포함해 설치 폭을 정합니다.", "B05": "바닥 고정 방식과 좌판 마감을 확인합니다."},models={"L01": ["P–01", "파고라", "600 mm 간격으로 접어 올린 금속 지붕 아래, 한쪽 벽을 따라 벤치를 뒀습니다. 천장 가장자리 두 곳에 조명을 숨겼습니다.", "도장 금속판 · 외장 HPL · 열처리 목재", [4908.0, 3521.0, 2818.1], "r651-L01.bin", "r651-L01.webp"], "L02": ["P–02", "티하우스", "3인 소파와 라운지체어 두 개를 낮은 커피테이블 주위에 놓았습니다. 내부 보기에서 지붕과 유리를 걷어 내고 가구 배치를 살펴보세요.", "유리 · 목재 데크 · 도장 강재 · 외장 HPL · 패브릭", [5808.0, 4149.0, 2826.9], "r651-L02.bin", "r651-L02.webp"], "L03": ["B–02", "평벤치", "끝이 둥근 두 장의 좌판과 위로 갈수록 좁아지는 받침을 조합했습니다. 받침 위에 얇은 금속선을 남겼습니다.", "열처리 목재 · 도장 강재 · 황동색 마감", [1860.0, 464.0, 445.0], "r651-L03.bin", "r651-L03.webp"], "L04": ["B–03", "등벤치", "등판을 두 줄로 나누고 양쪽에 짧은 팔걸이를 두었습니다. 등판을 받치는 금속대는 위에서 보이지 않도록 상단 아래에서 끝납니다.", "열처리 목재 · 도장 강재", [1860.0, 508.0, 820.0], "r651-L04.bin", "r651-L04.webp"], "L05": ["S–01", "자전거보관소", "540 mm 간격으로 세운 금속 이음이 처마에서 홈통까지 이어집니다. 뒤쪽 기둥에서 처마까지 안쪽 모서리를 둥글게 연결해 자전거 여섯 대가 드나드는 앞쪽을 비웠습니다.", "도장 강재 · 금속 지붕 · 외장 HPL", [5468.0, 2521.0, 2458.1], "r651-L05.bin", "r651-L05.webp"], "L06": ["T–01", "야외테이블", "가운데 기둥 하나가 원형 상판을 받칩니다. 독립된 스툴 네 개를 십자 방향으로 배치해 모서리 없이 둘러앉을 수 있습니다.", "외장 HPL · 도장 강재 · 열처리 목재", [2448.0, 2448.0, 746.0], "r651-L06.bin", "r651-L06.webp"], "L07": ["L–01", "경관조명", "둥글게 이어지는 아치 안에 빛을 뒤로 물려 넣었습니다. 낮에는 아치 윗부분을 통해 반대편 풍경이 보입니다.", "도장 알루미늄 · 확산 커버", [252.0, 174.0, 721.0], "r651-L07.bin", "r651-L07.webp"], "M01": ["B–01", "평벤치", "한쪽은 넓은 모래색 면으로, 반대쪽은 속이 빈 금속 프레임으로 받쳤습니다. 오른쪽 프레임은 바깥 R44와 안쪽 R18의 곡선이 이어집니다.", "외장 HPL · 도장 강재 · 열처리 목재", [1860.0, 464.0, 445.0], "r651-M01.bin", "r651-M01.webp"], "M02": ["PL–01", "플랜터", "높이가 256 mm 다른 두 식재함을 나란히 놓았습니다. 각각 분리해 배치할 수 있고 상부에는 가느다란 금속 테두리를 둘렀습니다.", "외장 HPL · 금속 내통 · 황동색 마감", [1590.0, 684.0, 768.0], "r651-M02.bin", "r651-M02.webp"], "C01": ["B–04", "플랜터벤치", "식재통을 218도로 감싸는 좌판입니다. 열린 쪽에서 식재통에 접근할 수 있고, 두 줄의 곡선 레일이 좌판을 받칩니다.", "외장 HPL · 도장 강재 · 열처리 목재", [2169.7, 1966.5, 648.0], "r651-C01.bin", "r651-C01.webp"], "C02": ["A–01", "조형물", "앞뒤로 떨어진 두 타원이 정면에서 겹치고, 옆으로 걸어가면 두께가 드러납니다. 각 타원은 별도 받침판에 놓입니다.", "브론즈 및 황동색 금속 · 석재 마감 기단", [1919.1, 1402.0, 2614.0], "r651-C02.bin", "r651-C02.webp"], "F01": ["F–01", "3인 소파", "넓은 원목 팔걸이 사이에 좌방석 세 개를 나란히 놓았습니다. 등받이 뒤로는 기울어진 목재 판재가 이어집니다.", "분체도장 강재 · 원목 · 교체형 아웃도어 패브릭 쿠션", [2404.0, 872.7000122070312, 855.9000244140625], "r651-F01.bin", "r651-F01.webp"], "F02": ["F–02", "라운지체어", "깊은 좌방석과 낮은 허리 쿠션을 조합했습니다. 티하우스에서는 두 자리를 정원 쪽으로 비스듬히 돌려 배치했습니다.", "분체도장 강재 · 원목 · 교체형 아웃도어 패브릭 쿠션", [1004.0, 872.4000244140625, 823.5], "r651-F02.bin", "r651-F02.webp"], "T02": ["T–02", "커피테이블", "폭이 넓은 두 다리에 원목을 덧대고, 모서리를 크게 둥글린 18 mm 석재 무늬 HPL 상판을 올렸습니다. 상판의 검은 심재가 가장자리를 따라 드러납니다.", "분체도장 강재 · 원목 · 외장 HPL", [1220.0, 678.0, 369.0], "r651-T02.bin", "r651-T02.webp"], "T03": ["T–03", "사이드테이블", "지름 448 mm의 작은 상판 아래에 원목 링을 끼웠습니다. 소파 옆에 찻잔과 책을 내려놓을 자리입니다. 상판의 검은 심재가 가장자리를 따라 드러납니다.", "분체도장 강재 · 원목 · 외장 HPL", [448.0, 448.0, 466.0], "r651-T03.bin", "r651-T03.webp"], "T04": ["T–04", "다이닝테이블", "긴 상판 아래로 받침을 안쪽에 모았습니다. 양쪽에 B–05 벤치를 배치하면 정원에서 여럿이 식사를 나눌 수 있습니다.", "도장 강재 · 목재", [2240.0, 788.0, 713.0], "r651-T04.bin", "r651-T04.webp"], "B05": ["B–05", "다이닝벤치", "밝은 HPL로 감싼 두 받침 위에 긴 목재 좌판을 얹었습니다. T–04 테이블보다 양 끝을 30 mm씩 짧게 잡았습니다.", "분체도장 강재 · 원목 · 외장 HPL", [2180.0, 424.0, 445.0], "r651-B05.bin", "r651-B05.webp"]};</script><script src="showroom-651.js"></script></body></html>
