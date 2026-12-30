@@ -143,7 +143,7 @@ footer a:hover i{transform:translateY(4px)}
 @media(max-height:530px){#frame{top:6%}#roomnav{top:0}#roomnav button{padding:3px 0}}
 @media(max-height:530px) and (max-width:800px){aside{width:28vw}.cta{width:27vw}.cta button{font-size:11px}}
 @media(max-width:365px) and (min-height:531px){#roomnav{top:11.5svh;gap:8px}#roomnav button{font-size:10px}header>div{gap:8px}#index,#bag{font-size:11px}}
-@media(max-width:365px){.tools:not(.static) #tip{display:none}}.item img[src^="r15-N0"]{object-fit:contain;mix-blend-mode:normal;background:#eee9df}#poster:not([src]){visibility:hidden}</style><link rel="preload" href="r20-showroom.js" as="script" fetchpriority="high">
+@media(max-width:365px){.tools:not(.static) #tip{display:none}}.item img[src^="r15-N0"]{object-fit:contain;mix-blend-mode:normal;background:#eee9df}#poster:not([src]){visibility:hidden}</style><link rel="preload" href="r21-showroom.js" as="script" fetchpriority="high">
 <script>
 const opening={"P-03": "N01", "P-04": "N02", "P-05": "N03", "A-02": "N04",'P-01':'L01','P-02':'L02','B-01':'M01','B-02':'L03','B-03':'L04','B-04':'C01','S-01':'L05','L-01':'L07','PL-01':'M02','A-01':'C02','T-01':'L06','T-02':'T02','T-03':'T03','T-04':'T04','B-05':'B05','F-01':'F01','F-02':'F02'}[location.hash.slice(1).replace(/-spec$/,'')]||'N02';
 const prime=(url,kind)=>{const l=document.createElement('link');l.rel='preload';l.as=kind;l.href=url;if(kind==='fetch')l.crossOrigin='anonymous';document.head.append(l)}
@@ -190,4 +190,4 @@ prime(assetList[opening][0],'fetch');prime(assetList[opening][1],'image')
  document.querySelector('.spec').innerHTML=item[4].map(Math.round).join(' × ')+' mm<br>'+item[3]
  document.getElementById('pick').textContent='+ 문의 목록에 담기'
 }
-</script><script defer src="r20-showroom.js"></script><dialog id="portfolio" aria-label="이미지 확대"><div class="ptop"><span></span><button type="button" aria-label="확대창 닫기">닫기　×</button></div><div class="pview"><button aria-label="두 배 확대" aria-pressed="false"><img alt=""></button></div><div class="pfoot"><button aria-label="이전 자료">←</button><output aria-live="polite"></output><button aria-label="다음 자료">→</button></div></dialog></body></html>
+</script><script defer src="r21-showroom.js"></script><dialog id="portfolio" aria-label="이미지 확대"><div class="ptop"><span></span><button type="button" aria-label="확대창 닫기">닫기　×</button></div><div class="pview"><button aria-label="두 배 확대" aria-pressed="false"><img alt=""></button></div><div class="pfoot"><button aria-label="이전 자료">←</button><output aria-live="polite"></output><button aria-label="다음 자료">→</button></div></dialog></body></html>
