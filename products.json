@@ -1,0 +1,285 @@
+{
+  "brand": "DPLNC",
+  "products": [
+    {
+      "sku": "A-01",
+      "name": "조형물",
+      "description": "브론즈색과 황동색 타원을 앞뒤로 배치했습니다. 정면에서는 두 타원이 겹쳐 보이고, 옆으로 이동하면 그 사이가 벌어져 보입니다.",
+      "material": "브론즈색·황동색 금속 · 석재 마감 기단",
+      "dimensions_mm": {
+        "width": 1919.1,
+        "depth": 1402.0,
+        "height": 2614.0
+      },
+      "installation": "주요 보행 동선에서 두 타원이 어떻게 겹쳐 보이는지 확인해 설치 각도를 정합니다. 현장 여건에 따라 내부 골조와 기초를 설계합니다.",
+      "image": "https://www.dplnc.com/r15-C02.webp",
+      "url": "https://www.dplnc.com/#A-01-spec"
+    },
+    {
+      "sku": "B-01",
+      "name": "평벤치",
+      "description": "목재 좌판 아래에 서로 다른 두 받침을 두었습니다. 한쪽은 모래색 HPL로 마감하고, 다른 쪽은 모서리가 둥근 금속 프레임으로 만들었습니다.",
+      "material": "외장용 HPL · 도장 강재 · 열처리 목재",
+      "dimensions_mm": {
+        "width": 1860.0,
+        "depth": 464.0,
+        "height": 445.0
+      },
+      "installation": "좌판 높이는 445 mm입니다. 좌판 양 끝은 받침보다 각각 55 mm, 65 mm 더 길게 뻗어 있습니다.",
+      "image": "https://www.dplnc.com/r15-M01.webp",
+      "url": "https://www.dplnc.com/#B-01-spec"
+    },
+    {
+      "sku": "B-02",
+      "name": "평벤치",
+      "description": "양 끝을 둥글게 다듬은 목재 좌판 아래에 위로 갈수록 좁아지는 받침을 두었습니다. 좌판과 받침 사이로 가느다란 황동색 테두리가 보입니다.",
+      "material": "열처리 목재 · 도장 강재 · 황동색 마감",
+      "dimensions_mm": {
+        "width": 1860.0,
+        "depth": 464.0,
+        "height": 445.0
+      },
+      "installation": "좌판 높이는 445 mm이며 두 판 사이의 간격은 8 mm입니다. 벤치 아래에는 고정 볼트를 조일 공간이 필요합니다.",
+      "image": "https://www.dplnc.com/r15-L03.webp",
+      "url": "https://www.dplnc.com/#B-02-spec"
+    },
+    {
+      "sku": "B-03",
+      "name": "등벤치",
+      "description": "등받이는 폭이 넓은 목재 두 장으로 만들고 양쪽에 짧은 팔걸이를 달았습니다. 등받이 뒤의 금속 지지대는 위로 드러나지 않게 설계했습니다.",
+      "material": "열처리 목재 · 도장 강재",
+      "dimensions_mm": {
+        "width": 1860.0,
+        "depth": 508.0,
+        "height": 820.0
+      },
+      "installation": "바닥에서 좌판까지는 445 mm, 팔걸이 윗면까지는 572 mm입니다. 제작 전에는 견본에 앉아 팔걸이 높이와 등받이 각도를 확인합니다.",
+      "image": "https://www.dplnc.com/r15-L04.webp",
+      "url": "https://www.dplnc.com/#B-03-spec"
+    },
+    {
+      "sku": "B-04",
+      "name": "플랜터벤치",
+      "description": "좌판이 가운데 화분을 218° 감싸는 형태입니다. 한쪽을 비워 식물을 손질하거나 물을 주기 편합니다.",
+      "material": "외장용 HPL · 도장 강재 · 열처리 목재",
+      "dimensions_mm": {
+        "width": 2169.7,
+        "depth": 1966.5,
+        "height": 648.0
+      },
+      "installation": "좌판 높이는 445 mm입니다. 식재 후 무게와 배수 조건을 고려해 기초를 설계합니다. 화면 속 식물은 연출용입니다.",
+      "image": "https://www.dplnc.com/r15-C01.webp",
+      "url": "https://www.dplnc.com/#B-04-spec"
+    },
+    {
+      "sku": "B-05",
+      "name": "다이닝벤치",
+      "description": "밝은색 HPL로 마감한 두 받침 위에 목재 좌판을 얹었습니다. T–04 테이블과 중심을 맞추면 벤치 양 끝이 상판보다 30 mm씩 안쪽에 들어옵니다.",
+      "material": "분체도장 강재 · 원목 · 외장용 HPL",
+      "dimensions_mm": {
+        "width": 2180.0,
+        "depth": 424.0,
+        "height": 445.0
+      },
+      "installation": "바닥 재질에 맞춰 벤치 고정 방식을 정하고, 설치 환경에 맞는 목재 마감을 선택합니다.",
+      "image": "https://www.dplnc.com/r15-B05.webp",
+      "url": "https://www.dplnc.com/#B-05-spec"
+    },
+    {
+      "sku": "F-01",
+      "name": "3인용 소파",
+      "description": "넓은 원목 팔걸이와 등받이가 특징인 3인용 소파입니다. 좌석마다 방석과 등쿠션을 분리해 교체할 수 있습니다.",
+      "material": "분체도장 강재 · 원목 · 탈착식 패브릭 쿠션",
+      "dimensions_mm": {
+        "width": 2404.0,
+        "depth": 872.7000122070312,
+        "height": 854.2000122070312
+      },
+      "installation": "소파 폭은 2,404 mm입니다. 반입 전에 출입구와 복도 폭을 확인해 주세요. 쿠션 원단과 충전재는 사용 환경에 맞춰 선택합니다.",
+      "image": "https://www.dplnc.com/r15-F01.webp",
+      "url": "https://www.dplnc.com/#F-01-spec"
+    },
+    {
+      "sku": "F-02",
+      "name": "라운지체어",
+      "description": "깊은 좌석에 허리를 받쳐 주는 작은 쿠션을 더했습니다. 3인용 소파와 같은 원목 팔걸이와 금속 프레임을 사용했습니다.",
+      "material": "분체도장 강재 · 원목 · 탈착식 패브릭 쿠션",
+      "dimensions_mm": {
+        "width": 1004.0,
+        "depth": 872.4000244140625,
+        "height": 821.7999877929688
+      },
+      "installation": "등받이가 뒤로 기울어져 있어 벽과 간격을 두고 배치합니다. 야외에서 사용할 경우 쿠션을 보관할 공간도 고려해 주세요.",
+      "image": "https://www.dplnc.com/r15-F02.webp",
+      "url": "https://www.dplnc.com/#F-02-spec"
+    },
+    {
+      "sku": "L-01",
+      "name": "경관조명",
+      "description": "아치 안쪽에 광원을 숨겨 눈부심을 줄였습니다. 아치 윗부분은 주변 풍경이 보이도록 비워 두었습니다.",
+      "material": "도장 알루미늄 · 확산 커버",
+      "dimensions_mm": {
+        "width": 252.0,
+        "depth": 174.0,
+        "height": 721.0
+      },
+      "installation": "화면에 보이는 밝기는 실제 조명과 다를 수 있습니다. 설치 장소에 따라 밝기와 빛이 퍼지는 범위, 방수 사양, 배선 경로를 정합니다.",
+      "image": "https://www.dplnc.com/r15-L07.webp",
+      "url": "https://www.dplnc.com/#L-01-spec"
+    },
+    {
+      "sku": "PL-01",
+      "name": "플랜터",
+      "description": "높이가 256 mm 차이 나는 플랜터 두 개가 한 세트입니다. 나란히 놓거나 각각 따로 사용할 수 있습니다.",
+      "material": "외장용 HPL · 금속 내통 · 황동색 마감",
+      "dimensions_mm": {
+        "width": 1590.0,
+        "depth": 684.0,
+        "height": 768.0
+      },
+      "installation": "예시 배치에서 두 플랜터 사이의 간격은 12 mm입니다. 심을 식물에 맞춰 배수구와 여과층, 방수 내통의 사양을 정합니다.",
+      "image": "https://www.dplnc.com/r15-M02.webp",
+      "url": "https://www.dplnc.com/#PL-01-spec"
+    },
+    {
+      "sku": "P-01",
+      "name": "파고라",
+      "description": "한쪽 벽을 따라 긴 벤치를 두고 천장 양쪽에 간접조명을 넣었습니다. 금속 지붕의 이음선 간격은 600 mm입니다.",
+      "material": "도장 금속판 · 외장용 HPL · 열처리 목재",
+      "dimensions_mm": {
+        "width": 4908.0,
+        "depth": 3521.0,
+        "height": 2818.1
+      },
+      "installation": "빗물이 뒤쪽 홈통으로 흐르도록 지붕에 2.8% 경사를 줬습니다. 기둥 뒤로 내려오는 배수관은 현장 배수구 위치에 맞춰 연결합니다.",
+      "image": "https://www.dplnc.com/r15-L01.webp",
+      "url": "https://www.dplnc.com/#P-01-spec"
+    },
+    {
+      "sku": "P-02",
+      "name": "티하우스",
+      "description": "유리 벽 너머로 정원이 보이는 5인용 티하우스입니다. 낮은 커피테이블을 중심으로 3인용 소파와 라운지체어 두 개를 배치했습니다.",
+      "material": "유리 · 목재 데크 · 도장 강재 · 외장용 HPL · 패브릭",
+      "dimensions_mm": {
+        "width": 5808.0,
+        "depth": 4149.0,
+        "height": 2826.9
+      },
+      "installation": "출입구 폭은 1,150 mm입니다. 현장 여건에 맞춰 바닥 단차와 지붕 배수 방식, 유리 고정 방식을 정합니다.",
+      "image": "https://www.dplnc.com/r15-L02.webp",
+      "url": "https://www.dplnc.com/#P-02-spec"
+    },
+    {
+      "sku": "P-03",
+      "name": "박공형 파고라",
+      "description": "박공 지붕 아래에 삼각형 유리창을 두었습니다. 접이식 문을 열면 안쪽의 소파와 바깥 벤치가 한 공간으로 이어집니다.",
+      "material": "도장 강재 · 하드우드 · 유리",
+      "dimensions_mm": {
+        "width": 6000,
+        "depth": 3600,
+        "height": 3650
+      },
+      "installation": "전면 접이식 문이 열리는 범위와 측면 벤치 앞의 통행 공간을 확인합니다.",
+      "image": "https://www.dplnc.com/r15-N01.webp",
+      "url": "https://www.dplnc.com/#P-03-spec"
+    },
+    {
+      "sku": "P-04",
+      "name": "티하우스 A",
+      "description": "유리로 둘러싼 라운지와 야외 테이블을 한 지붕 아래 배치했습니다. 바 좌석 앞 처마에서 가느다란 물줄기가 떨어집니다.",
+      "material": "강재 · 유리 · HPL · 석재 패널",
+      "dimensions_mm": {
+        "width": 10000,
+        "depth": 5500,
+        "height": 3500
+      },
+      "installation": "라운지 출입구와 데크의 높이 차, 바 좌석 뒤의 통행 폭을 현장에 맞춰 조정합니다.",
+      "image": "https://www.dplnc.com/r15-N02.webp",
+      "url": "https://www.dplnc.com/#P-04-spec"
+    },
+    {
+      "sku": "P-06",
+      "name": "원형 파고라",
+      "description": "지름 12m의 원형 프레임 위로 곡선 부재가 모입니다. 가운데를 비워 아래에서 하늘을 바라볼 수 있도록 했습니다.",
+      "material": "금속 프레임 · 화이트 분체도장",
+      "dimensions_mm": {
+        "width": 12000,
+        "depth": 12000,
+        "height": 6985
+      },
+      "installation": "설치 장소의 지반과 기초 조건에 따라 고정 방식과 조립 순서를 검토합니다.",
+      "image": "https://www.dplnc.com/r15-N04.webp",
+      "url": "https://www.dplnc.com/#P-06-spec"
+    },
+    {
+      "sku": "S-01",
+      "name": "자전거보관소",
+      "description": "자전거 여섯 대를 보관할 수 있습니다. 기둥을 뒤쪽에만 세워 자전거를 넣고 빼기 편합니다. 지붕에는 처마에서 홈통까지 540 mm 간격으로 이음선을 냈습니다.",
+      "material": "도장 강재 · 금속 지붕 · 외장용 HPL",
+      "dimensions_mm": {
+        "width": 5468.0,
+        "depth": 2521.0,
+        "height": 2458.1
+      },
+      "installation": "거치대 중심 간격은 723 mm입니다. 자전거를 나란히 세웠을 때 핸들이 서로 걸리지 않도록 간격을 확인합니다. 기초와 지붕의 고정 방식은 현장 여건에 따라 정합니다.",
+      "image": "https://www.dplnc.com/r15-L05.webp",
+      "url": "https://www.dplnc.com/#S-01-spec"
+    },
+    {
+      "sku": "T-01",
+      "name": "야외테이블",
+      "description": "지름 1,440 mm의 원형 테이블과 스툴 네 개로 구성됩니다. 상판을 가운데 기둥 하나로 받쳐 다리를 뻗을 공간을 확보했습니다.",
+      "material": "외장용 HPL · 도장 강재 · 열처리 목재",
+      "dimensions_mm": {
+        "width": 2448.0,
+        "depth": 2448.0,
+        "height": 746.0
+      },
+      "installation": "상판 높이는 746 mm입니다. 전체 크기는 스툴을 포함한 치수입니다. 테이블 주변에는 사람이 지나다닐 공간을 별도로 확보해 주세요.",
+      "image": "https://www.dplnc.com/r15-L06.webp",
+      "url": "https://www.dplnc.com/#T-01-spec"
+    },
+    {
+      "sku": "T-02",
+      "name": "커피테이블",
+      "description": "원목으로 장식한 두 다리 위에 석재 무늬 HPL 상판을 얹었습니다. 둥글게 다듬은 상판 가장자리에 HPL의 검은 단면이 드러납니다.",
+      "material": "분체도장 강재 · 원목 · 외장용 HPL",
+      "dimensions_mm": {
+        "width": 1220.0,
+        "depth": 678.0,
+        "height": 369.0
+      },
+      "installation": "상판 두께는 18 mm입니다. 설치할 때 두 받침의 수평을 맞춘 뒤 상판을 고정합니다.",
+      "image": "https://www.dplnc.com/r15-T02.webp",
+      "url": "https://www.dplnc.com/#T-02-spec"
+    },
+    {
+      "sku": "T-03",
+      "name": "사이드테이블",
+      "description": "소파 옆에 두고 쓰는 지름 448 mm의 원형 테이블입니다. 상판과 기둥 사이에는 원목 링을 끼웠습니다.",
+      "material": "분체도장 강재 · 원목 · 외장용 HPL",
+      "dimensions_mm": {
+        "width": 448.0,
+        "depth": 448.0,
+        "height": 466.0
+      },
+      "installation": "바닥이 평평한 곳에 놓고 받침이 흔들리거나 기울지 않는지 확인해 주세요.",
+      "image": "https://www.dplnc.com/r15-T03.webp",
+      "url": "https://www.dplnc.com/#T-03-spec"
+    },
+    {
+      "sku": "T-04",
+      "name": "다이닝테이블",
+      "description": "긴 상판을 중앙 받침 하나로 지지해 양쪽에서 편하게 앉고 일어날 수 있습니다. B–05 벤치 두 개와 함께 사용할 수 있습니다.",
+      "material": "도장 강재 · 목재",
+      "dimensions_mm": {
+        "width": 2240.0,
+        "depth": 788.0,
+        "height": 713.0
+      },
+      "installation": "벤치를 양쪽에 놓을 경우 앉고 일어날 공간과 벤치 뒤쪽 통로를 포함해 설치 폭을 정합니다.",
+      "image": "https://www.dplnc.com/r15-T04.webp",
+      "url": "https://www.dplnc.com/#T-04-spec"
+    }
+  ]
+}

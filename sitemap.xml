@@ -12,4 +12,5 @@
     <loc>https://www.dplnc.com/terms.html</loc>
     <priority>0.3</priority>
   </url>
+  <url><loc>https://www.dplnc.com/catalog.html</loc></url>
 </urlset>
