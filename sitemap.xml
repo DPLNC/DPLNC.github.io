@@ -1,16 +1,2 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url>
-    <loc>https://www.dplnc.com/</loc>
-    <priority>1.0</priority>
-  </url>
-  <url>
-    <loc>https://www.dplnc.com/privacy.html</loc>
-    <priority>0.3</priority>
-  </url>
-  <url>
-    <loc>https://www.dplnc.com/terms.html</loc>
-    <priority>0.3</priority>
-  </url>
-  <url><loc>https://www.dplnc.com/catalog.html</loc></url>
-</urlset>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"><url><loc>https://www.dplnc.com/</loc></url><url><loc>https://www.dplnc.com/privacy.html</loc></url><url><loc>https://www.dplnc.com/terms.html</loc></url><url><loc>https://www.dplnc.com/catalog.html</loc></url><url><loc>https://www.dplnc.com/design.html</loc></url><url><loc>https://www.dplnc.com/quote.html</loc></url><url><loc>https://www.dplnc.com/product-p-03.html</loc></url><url><loc>https://www.dplnc.com/product-p-04.html</loc></url><url><loc>https://www.dplnc.com/product-p-06.html</loc></url><url><loc>https://www.dplnc.com/product-p-01.html</loc></url><url><loc>https://www.dplnc.com/product-p-02.html</loc></url><url><loc>https://www.dplnc.com/product-b-02.html</loc></url><url><loc>https://www.dplnc.com/product-b-03.html</loc></url><url><loc>https://www.dplnc.com/product-s-01.html</loc></url><url><loc>https://www.dplnc.com/product-t-01.html</loc></url><url><loc>https://www.dplnc.com/product-l-01.html</loc></url><url><loc>https://www.dplnc.com/product-b-01.html</loc></url><url><loc>https://www.dplnc.com/product-pl-01.html</loc></url><url><loc>https://www.dplnc.com/product-b-04.html</loc></url><url><loc>https://www.dplnc.com/product-a-01.html</loc></url><url><loc>https://www.dplnc.com/product-f-01.html</loc></url><url><loc>https://www.dplnc.com/product-f-02.html</loc></url><url><loc>https://www.dplnc.com/product-t-02.html</loc></url><url><loc>https://www.dplnc.com/product-t-03.html</loc></url><url><loc>https://www.dplnc.com/product-t-04.html</loc></url><url><loc>https://www.dplnc.com/product-b-05.html</loc></url></urlset>
