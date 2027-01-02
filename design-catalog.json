@@ -10,10 +10,13 @@
       3650
     ],
     "image": "r15-N01.webp",
-    "pdf": "DPLNC-P-03-spec.pdf",
-    "dxf": "DPLNC-P-03-plan.dxf",
+    "pdf": null,
+    "dxf": null,
     "obj": null,
-    "outline": false
+    "outline": false,
+    "plan": null,
+    "download_status": "held",
+    "download_note": "규격 확인 중"
   },
   {
     "code": "P-04",
@@ -26,10 +29,13 @@
       3500
     ],
     "image": "r15-N02.webp",
-    "pdf": "DPLNC-P-04-spec.pdf",
-    "dxf": "DPLNC-P-04-plan.dxf",
-    "obj": "DPLNC-P-04-3D.zip",
-    "outline": true
+    "pdf": null,
+    "dxf": null,
+    "obj": null,
+    "outline": false,
+    "plan": null,
+    "download_status": "held",
+    "download_note": "규격 확인 중"
   },
   {
     "code": "P-06",
@@ -43,9 +49,13 @@
     ],
     "image": "r15-N04.webp",
     "pdf": "DPLNC-P-06-spec.pdf",
-    "dxf": "DPLNC-P-06-plan.dxf",
+    "dxf": "DPLNC-P-06-ortho.dxf",
     "obj": "DPLNC-P-06-3D.zip",
-    "outline": true
+    "outline": true,
+    "plan": "DPLNC-P-06-plan.dxf",
+    "download_status": "ready",
+    "download_note": "쇼룸 기반 설계 참고용",
+    "revision": "PUBLIC R1"
   },
   {
     "code": "P-01",
@@ -59,9 +69,13 @@
     ],
     "image": "r15-L01.webp",
     "pdf": "DPLNC-P-01-spec.pdf",
-    "dxf": "DPLNC-P-01-plan.dxf",
+    "dxf": "DPLNC-P-01-ortho.dxf",
     "obj": "DPLNC-P-01-3D.zip",
-    "outline": true
+    "outline": true,
+    "plan": "DPLNC-P-01-plan.dxf",
+    "download_status": "ready",
+    "download_note": "쇼룸 기반 설계 참고용",
+    "revision": "PUBLIC R1"
   },
   {
     "code": "P-02",
@@ -75,9 +89,13 @@
     ],
     "image": "r15-L02.webp",
     "pdf": "DPLNC-P-02-spec.pdf",
-    "dxf": "DPLNC-P-02-plan.dxf",
+    "dxf": "DPLNC-P-02-ortho.dxf",
     "obj": "DPLNC-P-02-3D.zip",
-    "outline": true
+    "outline": true,
+    "plan": "DPLNC-P-02-plan.dxf",
+    "download_status": "ready",
+    "download_note": "쇼룸 기반 설계 참고용",
+    "revision": "PUBLIC R1"
   },
   {
     "code": "B-02",
@@ -91,9 +109,13 @@
     ],
     "image": "r15-L03.webp",
     "pdf": "DPLNC-B-02-spec.pdf",
-    "dxf": "DPLNC-B-02-plan.dxf",
+    "dxf": "DPLNC-B-02-ortho.dxf",
     "obj": "DPLNC-B-02-3D.zip",
-    "outline": true
+    "outline": true,
+    "plan": "DPLNC-B-02-plan.dxf",
+    "download_status": "ready",
+    "download_note": "쇼룸 기반 설계 참고용",
+    "revision": "PUBLIC R1"
   },
   {
     "code": "B-03",
@@ -107,9 +129,13 @@
     ],
     "image": "r15-L04.webp",
     "pdf": "DPLNC-B-03-spec.pdf",
-    "dxf": "DPLNC-B-03-plan.dxf",
+    "dxf": "DPLNC-B-03-ortho.dxf",
     "obj": "DPLNC-B-03-3D.zip",
-    "outline": true
+    "outline": true,
+    "plan": "DPLNC-B-03-plan.dxf",
+    "download_status": "ready",
+    "download_note": "쇼룸 기반 설계 참고용",
+    "revision": "PUBLIC R1"
   },
   {
     "code": "S-01",
@@ -123,9 +149,13 @@
     ],
     "image": "r15-L05.webp",
     "pdf": "DPLNC-S-01-spec.pdf",
-    "dxf": "DPLNC-S-01-plan.dxf",
+    "dxf": "DPLNC-S-01-ortho.dxf",
     "obj": "DPLNC-S-01-3D.zip",
-    "outline": true
+    "outline": true,
+    "plan": "DPLNC-S-01-plan.dxf",
+    "download_status": "ready",
+    "download_note": "쇼룸 기반 설계 참고용",
+    "revision": "PUBLIC R1"
   },
   {
     "code": "T-01",
@@ -139,9 +169,13 @@
     ],
     "image": "r15-L06.webp",
     "pdf": "DPLNC-T-01-spec.pdf",
-    "dxf": "DPLNC-T-01-plan.dxf",
+    "dxf": "DPLNC-T-01-ortho.dxf",
     "obj": "DPLNC-T-01-3D.zip",
-    "outline": true
+    "outline": true,
+    "plan": "DPLNC-T-01-plan.dxf",
+    "download_status": "ready",
+    "download_note": "쇼룸 기반 설계 참고용",
+    "revision": "PUBLIC R1"
   },
   {
     "code": "L-01",
@@ -155,9 +189,13 @@
     ],
     "image": "r15-L07.webp",
     "pdf": "DPLNC-L-01-spec.pdf",
-    "dxf": "DPLNC-L-01-plan.dxf",
+    "dxf": "DPLNC-L-01-ortho.dxf",
     "obj": "DPLNC-L-01-3D.zip",
-    "outline": true
+    "outline": true,
+    "plan": "DPLNC-L-01-plan.dxf",
+    "download_status": "ready",
+    "download_note": "쇼룸 기반 설계 참고용",
+    "revision": "PUBLIC R1"
   },
   {
     "code": "B-01",
@@ -171,9 +209,13 @@
     ],
     "image": "r15-M01.webp",
     "pdf": "DPLNC-B-01-spec.pdf",
-    "dxf": "DPLNC-B-01-plan.dxf",
+    "dxf": "DPLNC-B-01-ortho.dxf",
     "obj": "DPLNC-B-01-3D.zip",
-    "outline": true
+    "outline": true,
+    "plan": "DPLNC-B-01-plan.dxf",
+    "download_status": "ready",
+    "download_note": "쇼룸 기반 설계 참고용",
+    "revision": "PUBLIC R1"
   },
   {
     "code": "PL-01",
@@ -187,9 +229,13 @@
     ],
     "image": "r15-M02.webp",
     "pdf": "DPLNC-PL-01-spec.pdf",
-    "dxf": "DPLNC-PL-01-plan.dxf",
+    "dxf": "DPLNC-PL-01-ortho.dxf",
     "obj": "DPLNC-PL-01-3D.zip",
-    "outline": true
+    "outline": true,
+    "plan": "DPLNC-PL-01-plan.dxf",
+    "download_status": "ready",
+    "download_note": "쇼룸 기반 설계 참고용",
+    "revision": "PUBLIC R1"
   },
   {
     "code": "B-04",
@@ -202,10 +248,13 @@
       648
     ],
     "image": "r15-C01.webp",
-    "pdf": "DPLNC-B-04-spec.pdf",
-    "dxf": "DPLNC-B-04-plan.dxf",
-    "obj": "DPLNC-B-04-3D.zip",
-    "outline": true
+    "pdf": null,
+    "dxf": null,
+    "obj": null,
+    "outline": false,
+    "plan": null,
+    "download_status": "held",
+    "download_note": "규격 확인 중"
   },
   {
     "code": "A-01",
@@ -219,9 +268,13 @@
     ],
     "image": "r15-C02.webp",
     "pdf": "DPLNC-A-01-spec.pdf",
-    "dxf": "DPLNC-A-01-plan.dxf",
+    "dxf": "DPLNC-A-01-ortho.dxf",
     "obj": "DPLNC-A-01-3D.zip",
-    "outline": true
+    "outline": true,
+    "plan": "DPLNC-A-01-plan.dxf",
+    "download_status": "ready",
+    "download_note": "쇼룸 기반 설계 참고용",
+    "revision": "PUBLIC R1"
   },
   {
     "code": "F-01",
@@ -235,9 +288,13 @@
     ],
     "image": "r15-F01.webp",
     "pdf": "DPLNC-F-01-spec.pdf",
-    "dxf": "DPLNC-F-01-plan.dxf",
+    "dxf": "DPLNC-F-01-ortho.dxf",
     "obj": "DPLNC-F-01-3D.zip",
-    "outline": true
+    "outline": true,
+    "plan": "DPLNC-F-01-plan.dxf",
+    "download_status": "ready",
+    "download_note": "쇼룸 기반 설계 참고용",
+    "revision": "PUBLIC R1"
   },
   {
     "code": "F-02",
@@ -251,9 +308,13 @@
     ],
     "image": "r15-F02.webp",
     "pdf": "DPLNC-F-02-spec.pdf",
-    "dxf": "DPLNC-F-02-plan.dxf",
+    "dxf": "DPLNC-F-02-ortho.dxf",
     "obj": "DPLNC-F-02-3D.zip",
-    "outline": true
+    "outline": true,
+    "plan": "DPLNC-F-02-plan.dxf",
+    "download_status": "ready",
+    "download_note": "쇼룸 기반 설계 참고용",
+    "revision": "PUBLIC R1"
   },
   {
     "code": "T-02",
@@ -267,9 +328,13 @@
     ],
     "image": "r15-T02.webp",
     "pdf": "DPLNC-T-02-spec.pdf",
-    "dxf": "DPLNC-T-02-plan.dxf",
+    "dxf": "DPLNC-T-02-ortho.dxf",
     "obj": "DPLNC-T-02-3D.zip",
-    "outline": true
+    "outline": true,
+    "plan": "DPLNC-T-02-plan.dxf",
+    "download_status": "ready",
+    "download_note": "쇼룸 기반 설계 참고용",
+    "revision": "PUBLIC R1"
   },
   {
     "code": "T-03",
@@ -283,9 +348,13 @@
     ],
     "image": "r15-T03.webp",
     "pdf": "DPLNC-T-03-spec.pdf",
-    "dxf": "DPLNC-T-03-plan.dxf",
+    "dxf": "DPLNC-T-03-ortho.dxf",
     "obj": "DPLNC-T-03-3D.zip",
-    "outline": true
+    "outline": true,
+    "plan": "DPLNC-T-03-plan.dxf",
+    "download_status": "ready",
+    "download_note": "쇼룸 기반 설계 참고용",
+    "revision": "PUBLIC R1"
   },
   {
     "code": "T-04",
@@ -299,9 +368,13 @@
     ],
     "image": "r15-T04.webp",
     "pdf": "DPLNC-T-04-spec.pdf",
-    "dxf": "DPLNC-T-04-plan.dxf",
+    "dxf": "DPLNC-T-04-ortho.dxf",
     "obj": "DPLNC-T-04-3D.zip",
-    "outline": true
+    "outline": true,
+    "plan": "DPLNC-T-04-plan.dxf",
+    "download_status": "ready",
+    "download_note": "쇼룸 기반 설계 참고용",
+    "revision": "PUBLIC R1"
   },
   {
     "code": "B-05",
@@ -315,8 +388,12 @@
     ],
     "image": "r15-B05.webp",
     "pdf": "DPLNC-B-05-spec.pdf",
-    "dxf": "DPLNC-B-05-plan.dxf",
+    "dxf": "DPLNC-B-05-ortho.dxf",
     "obj": "DPLNC-B-05-3D.zip",
-    "outline": true
+    "outline": true,
+    "plan": "DPLNC-B-05-plan.dxf",
+    "download_status": "ready",
+    "download_note": "쇼룸 기반 설계 참고용",
+    "revision": "PUBLIC R1"
   }
 ]
