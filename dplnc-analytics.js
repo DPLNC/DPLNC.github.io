@@ -51,7 +51,7 @@
     if(surface==='catalog') lastCatalog=c; else lastProduct=c;
     send('product_view',{product_code:c});
   }
-  // Serverless site: analytics tag has no access to uploaded quote files or form values.
+  // Our instrumentation never reads or transmits uploaded quote files or form fields.
   function start() {
     if (active || !permitted) return;
     active=true;
@@ -62,11 +62,10 @@
     window.gtag('consent','update',{...denied,analytics_storage:'granted'});
     window.gtag('set',{allow_google_signals:false,allow_ad_personalization_signals:false,ads_data_redaction:true,page_location:pageLocation,page_referrer:referrer});
     window.gtag('js',new Date());
-    window.gtag('config',ID,{send_page_view:false,allow_google_signals:false,allow_ad_personalization_signals:false,page_location:pageLocation,page_referrer:referrer});
+    window.gtag('config',ID,{send_page_view:true,allow_google_signals:false,allow_ad_personalization_signals:false,page_location:pageLocation,page_referrer:referrer});
     const script=document.createElement('script');
     script.async=true; script.src='https://www.googletagmanager.com/gtag/js?id='+ID; script.referrerPolicy='origin';
     document.head.append(script);
-    send('page_view');
     productView();
     if(surface==='quote') send('quote_start',{product_code:quoteCode,quote_source:source});
   }
